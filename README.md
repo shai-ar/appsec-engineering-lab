@@ -11,7 +11,11 @@ Pure functions isolate security invariants for reproducible negative testing. De
 Run `python -m unittest discover -v` from the root with Python 3.11+. CI runs regression tests and Bandit medium/high severity static analysis. No third-party runtime dependencies.
 
 ## Alternatives and limitations
-Centralized ABAC/RBAC can support complex authorization; template autoescaping can replace manual encoding. Network egress enforcement and DNS/IP validation are needed for SSRF protection; this predicate alone is insufficient. No HTTP service, DAST, secret scan or production deployment is claimed.
+Centralized ABAC/RBAC can support complex authorization; template autoescaping can replace manual encoding. Network egress enforcement and DNS/IP validation are needed for SSRF protection; this predicate alone is insufficient. No HTTP service, DAST or production deployment is claimed. A separate workflow scans tracked files for potential secrets.
 
 ## Verification
 [Source](appsec.py), [negative tests](test_appsec.py), [CI](.github/workflows/ci.yml). Tests cover cross-tenant access, owner mismatch, script encoding, deceptive hostnames, userinfo and nonstandard ports. See Actions for actual scan results. OWASP ASVS is a reference, not a certification.
+
+## Rights and responsible contributions
+
+[Rights notice](NOTICE.md) · [Security policy](SECURITY.md) · [Contribution policy](CONTRIBUTING.md).
