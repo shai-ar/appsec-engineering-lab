@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/shai-ar/appsec-engineering-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/shai-ar/appsec-engineering-lab/actions/workflows/ci.yml)
 
-Synthetic document-service reference controls: tenant and owner authorization, HTML output encoding and HTTPS origin allowlisting. AI-assisted educational implementation.
+Synthetic document-service reference controls: tenant and owner authorization, HTML output encoding and HTTPS origin allowlisting. Educational reference implementation.
 
 ## Approach
 Pure functions isolate security invariants for reproducible negative testing. Deny object access unless tenant and owner match; encode untrusted text at the HTML boundary; parse URLs and compare exact origins. Identity must be authenticated upstream.
