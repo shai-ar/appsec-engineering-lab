@@ -16,6 +16,10 @@ Centralized ABAC/RBAC can support complex authorization; template autoescaping c
 ## Verification
 [Source](appsec.py), [negative tests](test_appsec.py), [CI](.github/workflows/ci.yml). Tests cover cross-tenant access, owner mismatch, script encoding, deceptive hostnames, userinfo and nonstandard ports. See Actions for actual scan results. OWASP ASVS is a reference, not a certification.
 
+## Threat-driven security reference
+
+[PR #9](https://github.com/shai-ar/appsec-engineering-lab/pull/9) merged at [`048ef28`](https://github.com/shai-ar/appsec-engineering-lab/commit/048ef28dbb89db1d421c491bca157f6b1a3df802); [10 passing regression tests and Bandit](https://github.com/shai-ar/appsec-engineering-lab/actions/runs/50550744270) on that main revision. Run `python -m unittest -v test_threat_boundaries` to reproduce fail-closed authorization, bounded HTML text, strict HTTPS origins, injected DNS candidate validation and redirect rechecks. [Threat model, controls and residual risks](docs/threat-boundaries.md) · [Tests](test_threat_boundaries.py). The resolver is synthetic and no HTTP transport is implemented; address pinning, certificate verification and network egress enforcement remain external.
+
 ## Rights and responsible contributions
 
 [Rights notice](NOTICE.md) · [Security policy](SECURITY.md) · [Contribution policy](CONTRIBUTING.md).
