@@ -1,5 +1,7 @@
 # Application Security Engineering Lab
 
+Part of the [Engineering Portfolio](https://github.com/shai-ar/engineering-portfolio). Explore the [engineering lessons](https://github.com/shai-ar/engineering-portfolio/tree/main/lessons) and [related learning material](https://github.com/shai-ar/engineering-portfolio/blob/main/docs/document-security.md). This repository retains its specialist reference implementation and tests; the portfolio provides the shared learning path.
+
 [![CI](https://github.com/shai-ar/appsec-engineering-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/shai-ar/appsec-engineering-lab/actions/workflows/ci.yml)
 
 Synthetic document-service reference controls: tenant and owner authorization, HTML output encoding and HTTPS origin allowlisting. Educational reference implementation.
